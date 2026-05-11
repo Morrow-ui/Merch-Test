@@ -1,0 +1,29 @@
+[
+    {
+        "order_num": "SM-27E7E1",
+        "fname": "Joshua",
+        "lname": "Chico",
+        "email": "joshuachico25@gmail.com",
+        "student_id": "2024001274",
+        "course": "Institute of Computer Studies",
+        "year": "2nd Year",
+        "payment": "student_council",
+        "pickup": "Wednesday 1:00 PM – 5:00 PM",
+        "notes": "Pakibilisan po...",
+        "cart": [
+            {
+                "key": "University Shirt (Original Design)|2XL",
+                "name": "University Shirt (Original Design)",
+                "price": 0,
+                "emoji": "👕",
+                "size": "2XL",
+                "category": "University",
+                "qty": 1
+            }
+        ],
+        "total": 0,
+        "date": "May 11, 2026",
+        "status": "pending",
+        "received_at": "2026-05-11 21:21:05"
+    }
+]

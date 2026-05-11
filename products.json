@@ -1,0 +1,183 @@
+[
+    {
+        "id": 1,
+        "emoji": "👕",
+        "name": "BSIT Insti Shirt 2025",
+        "category": "Insti Shirt",
+        "price": 450,
+        "original": null,
+        "badge": "new",
+        "colors": [
+            "#1A5CD4",
+            "#fff",
+            "#1A1209"
+        ],
+        "stock": 50,
+        "description": "Official BSIT institute shirt for 2025."
+    },
+    {
+        "id": 2,
+        "emoji": "👔",
+        "name": "Male Uniform Set",
+        "category": "Uniform",
+        "price": 1200,
+        "original": 1500,
+        "badge": "sale",
+        "colors": [
+            "#fff",
+            "#1A1209"
+        ],
+        "stock": 30,
+        "description": "Complete male uniform set."
+    },
+    {
+        "id": 3,
+        "emoji": "👗",
+        "name": "Female Uniform Set",
+        "category": "Uniform",
+        "price": 1100,
+        "original": 1400,
+        "badge": "sale",
+        "colors": [
+            "#fff",
+            "#B0C4DE"
+        ],
+        "stock": 30,
+        "description": "Complete female uniform set."
+    },
+    {
+        "id": 4,
+        "emoji": "🎽",
+        "name": "PE Uniform Shirt",
+        "category": "PE Uniform",
+        "price": 350,
+        "original": null,
+        "badge": "popular",
+        "colors": [
+            "#D4511A",
+            "#1A1209"
+        ],
+        "stock": 80,
+        "description": "Standard PE shirt for all students."
+    },
+    {
+        "id": 5,
+        "emoji": "🧥",
+        "name": "Corpo Blazer — BSBA",
+        "category": "Corpo Attire",
+        "price": 1800,
+        "original": null,
+        "badge": "new",
+        "colors": [
+            "#1A1209",
+            "#8A7D6B"
+        ],
+        "stock": 20,
+        "description": "Official corporate blazer for BSBA students."
+    },
+    {
+        "id": 6,
+        "emoji": "🪢",
+        "name": "School ID Lace — Blue",
+        "category": "ID Lace",
+        "price": 85,
+        "original": null,
+        "badge": null,
+        "colors": [
+            "#1A5CD4",
+            "#D4511A",
+            "#2A7A4B"
+        ],
+        "stock": 200,
+        "description": "Blue school ID lace with BASC logo."
+    },
+    {
+        "id": 7,
+        "emoji": "🪢",
+        "name": "School ID Lace — Red",
+        "category": "ID Lace",
+        "price": 85,
+        "original": null,
+        "badge": null,
+        "colors": [
+            "#D4511A",
+            "#1A1209"
+        ],
+        "stock": 200,
+        "description": "Red school ID lace with BASC logo."
+    },
+    {
+        "id": 8,
+        "emoji": "👕",
+        "name": "Thesis Shirt — BSCS",
+        "category": "Thesis Shirt",
+        "price": 500,
+        "original": null,
+        "badge": "new",
+        "colors": [
+            "#2A7A4B",
+            "#fff"
+        ],
+        "stock": 40,
+        "description": "Official thesis shirt for BSCS graduates."
+    },
+    {
+        "id": 9,
+        "emoji": "👔",
+        "name": "Corpo Polo — Male",
+        "category": "Corpo Attire",
+        "price": 650,
+        "original": 800,
+        "badge": "sale",
+        "colors": [
+            "#fff",
+            "#1A5CD4"
+        ],
+        "stock": 35,
+        "description": "Official male corporate polo."
+    },
+    {
+        "id": 10,
+        "emoji": "🎽",
+        "name": "PE Shorts",
+        "category": "PE Uniform",
+        "price": 280,
+        "original": null,
+        "badge": null,
+        "colors": [
+            "#1A1209",
+            "#1A5CD4"
+        ],
+        "stock": 90,
+        "description": "Standard PE shorts for all students."
+    },
+    {
+        "id": 11,
+        "emoji": "👕",
+        "name": "BSCS Insti Shirt 2025",
+        "category": "Insti Shirt",
+        "price": 450,
+        "original": null,
+        "badge": "popular",
+        "colors": [
+            "#2A7A4B",
+            "#fff"
+        ],
+        "stock": 50,
+        "description": "Official BSCS institute shirt for 2025."
+    },
+    {
+        "id": 12,
+        "emoji": "🧥",
+        "name": "Corpo Blazer — BSIT",
+        "category": "Corpo Attire",
+        "price": 1800,
+        "original": null,
+        "badge": null,
+        "colors": [
+            "#1A1209"
+        ],
+        "stock": 18,
+        "description": "Official corporate blazer for BSIT students."
+    }
+]
